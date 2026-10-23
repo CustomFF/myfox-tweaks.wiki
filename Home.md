@@ -1,3 +1,7 @@
+[MyFox tweaks](https://github.com/CustomFF/myfox-tweaks) are my styles and settings for the Firefox interface. They are installed and updated by [MyFox](https://github.com/CustomFF/myfox), or by hand: see the [README](https://github.com/CustomFF/myfox-tweaks#readme).
+
+Below is what exactly they change in Firefox.
+
 # Why all this
 
 Mozilla's designers (or whoever does this over there) have been experimenting with the browser's interface for a long time, and in my view it gets worse the further they go. I may be wrong, but it feels like these people don't use their own product. They probably sit in Chrome, having never known another browser. But that's just my guess.
