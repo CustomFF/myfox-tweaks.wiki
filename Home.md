@@ -14,7 +14,17 @@ I want to keep my habits and use the screen space wisely. What's the point of a 
 
 # What's changed
 
-The changes below are shown in pairs of screenshots: on the left (or on top) the "original" Firefox, on the right (or below) Firefox with MyFox tweaks.
+The changes below are shown in "before" and "after" pairs of screenshots: the original Firefox and Firefox with MyFox tweaks.
+
+The overall look:
+
+Light theme:
+
+<a href="images/readme-en-light.png"><img alt="Firefox before and after MyFox tweaks, light theme" src="images/readme-en-light.png"></a>
+
+Dark theme:
+
+<a href="images/readme-en-dark.png"><img alt="Firefox before and after MyFox tweaks, dark theme" src="images/readme-en-dark.png"></a>
 
 ## The whole interface
 
@@ -32,13 +42,10 @@ The look of tabs, buttons, fields, switches and checkboxes is made for the color
 
 The theme is switched on about:myfox, "Settings" → "Appearance". The websites' light or dark appearance switches along with it.
 
-Light theme:
-
-<a href="images/about-settings-en-light.png"><img alt="about:myfox, Settings → Appearance, light theme" src="images/about-settings-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/about-settings-en-dark.png"><img alt="about:myfox, Settings → Appearance, dark theme" src="images/about-settings-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/about-settings-en-light.png"><img alt="about:myfox, Settings → Appearance, light theme" src="images/about-settings-en-light.png"></a></td><td><a href="images/about-settings-en-dark.png"><img alt="about:myfox, Settings → Appearance, dark theme" src="images/about-settings-en-dark.png"></a></td></tr>
+</table>
 
 ## Tabs
 
@@ -62,6 +69,23 @@ Dark theme:
 
 In the original Firefox a container tab is marked with a straight line in the container's color. It doesn't follow the tab's rounded corners, and between vertical tabs it looks like a separator. In MyFox tweaks a horizontal tab's line in the container color runs along its top and bends round its corners, a vertical one is tinted with a gradient from its outer edge. When a container tab is selected, the window takes a faint tint of its color: you can see which container the page is in.
 
+Horizontal tabs:
+
+Light theme:
+
+<a href="images/hcontainers-en-light.png"><img alt="Container tabs, light theme" src="images/hcontainers-en-light.png"></a>
+
+Dark theme:
+
+<a href="images/hcontainers-en-dark.png"><img alt="Container tabs, dark theme" src="images/hcontainers-en-dark.png"></a>
+
+Vertical tabs:
+
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/vcontainers-en-light.png"><img alt="Vertical container tabs, light theme" src="images/vcontainers-en-light.png"></a></td><td><a href="images/vcontainers-en-dark.png"><img alt="Vertical container tabs, dark theme" src="images/vcontainers-en-dark.png"></a></td></tr>
+</table>
+
 ### Groups
 
 In the original Firefox a group is a line in the group's color under its tabs. In MyFox tweaks a group is a backing in its color, rounded like a tab, with a label carrying its name at the start; the group's tabs are tinted with its color. A collapsed group shows the number of its tabs on the label. Hovering the label recolors the whole group.
@@ -83,23 +107,17 @@ When vertical tabs are turned on, the original Firefox repaints the whole window
 - With the sidebar expanded, a group is a tree in its color: branches lead from the label with its name to the tabs. In the original Firefox it's a line beside the group's tabs.
 - The "New tab" row is just an icon, without a label.
 
-Light theme:
-
-<a href="images/vertical-en-light.png"><img alt="Vertical tabs, light theme" src="images/vertical-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/vertical-en-dark.png"><img alt="Vertical tabs, dark theme" src="images/vertical-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/vertical-en-light.png"><img alt="Vertical tabs, light theme" src="images/vertical-en-light.png"></a></td><td><a href="images/vertical-en-dark.png"><img alt="Vertical tabs, dark theme" src="images/vertical-en-dark.png"></a></td></tr>
+</table>
 
 The sidebar collapsed to icons:
 
-Light theme:
-
-<a href="images/vcollapsed-en-light.png"><img alt="Vertical tabs, sidebar collapsed to icons, light theme" src="images/vcollapsed-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/vcollapsed-en-dark.png"><img alt="Vertical tabs, sidebar collapsed to icons, dark theme" src="images/vcollapsed-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/vcollapsed-en-light.png"><img alt="Vertical tabs, sidebar collapsed to icons, light theme" src="images/vcollapsed-en-light.png"></a></td><td><a href="images/vcollapsed-en-dark.png"><img alt="Vertical tabs, sidebar collapsed to icons, dark theme" src="images/vcollapsed-en-dark.png"></a></td></tr>
+</table>
 
 ### Split view
 
@@ -128,48 +146,36 @@ In the original Firefox the sidebar is a set of odds and ends: each section has 
 - Margins of 4px instead of 12px, history rows 24px instead of 28px, row highlights without pills.
 - History looks like the bookmarks tree: rows nested under their date. In the original Firefox the dates are big card headings.
 - The bookmarks tree has no yellow dotted frame round the current row. That's GTK's system frame, weird and legacy.
-- Every section's heading and search are at the same height.
+- Every section's heading and search are at the same height and don't jump when switching sections.
 - Passwords in the same style as bookmarks and history. In the original Firefox passwords have their own near-black background and big cards. More in [Passwords](#passwords).
 
-Bookmarks, history, tabs from other devices and passwords: in each pair the original Firefox on the left, MyFox tweaks on the right.
-
-Light theme:
+Bookmarks, history, tabs from other devices and passwords:
 
 <table>
-<tr><td><a href="images/p-bookmarks-en-light.png"><img alt="Bookmarks, light theme" src="images/p-bookmarks-en-light.png"></a></td><td><a href="images/p-history-en-light.png"><img alt="History, light theme" src="images/p-history-en-light.png"></a></td></tr>
-<tr><td><a href="images/p-synced-en-light.png"><img alt="Tabs from other devices, light theme" src="images/p-synced-en-light.png"></a></td><td><a href="images/p-passwords-en-light.png"><img alt="Passwords, light theme" src="images/p-passwords-en-light.png"></a></td></tr>
-</table>
-
-Dark theme:
-
-<table>
-<tr><td><a href="images/p-bookmarks-en-dark.png"><img alt="Bookmarks, dark theme" src="images/p-bookmarks-en-dark.png"></a></td><td><a href="images/p-history-en-dark.png"><img alt="History, dark theme" src="images/p-history-en-dark.png"></a></td></tr>
-<tr><td><a href="images/p-synced-en-dark.png"><img alt="Tabs from other devices, dark theme" src="images/p-synced-en-dark.png"></a></td><td><a href="images/p-passwords-en-dark.png"><img alt="Passwords, dark theme" src="images/p-passwords-en-dark.png"></a></td></tr>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/p-bookmarks-en-light.png"><img alt="Bookmarks, light theme" src="images/p-bookmarks-en-light.png"></a></td><td><a href="images/p-bookmarks-en-dark.png"><img alt="Bookmarks, dark theme" src="images/p-bookmarks-en-dark.png"></a></td></tr>
+<tr><td><a href="images/p-history-en-light.png"><img alt="History, light theme" src="images/p-history-en-light.png"></a></td><td><a href="images/p-history-en-dark.png"><img alt="History, dark theme" src="images/p-history-en-dark.png"></a></td></tr>
+<tr><td><a href="images/p-synced-en-light.png"><img alt="Tabs from other devices, light theme" src="images/p-synced-en-light.png"></a></td><td><a href="images/p-synced-en-dark.png"><img alt="Tabs from other devices, dark theme" src="images/p-synced-en-dark.png"></a></td></tr>
+<tr><td><a href="images/p-passwords-en-light.png"><img alt="Passwords, light theme" src="images/p-passwords-en-light.png"></a></td><td><a href="images/p-passwords-en-dark.png"><img alt="Passwords, dark theme" src="images/p-passwords-en-dark.png"></a></td></tr>
 </table>
 
 ### New in the sidebar
 
-- **Downloads.** As in Opera Presto, which had Downloads in its sidebar. The list of downloads with a heading, a search and a "Clear downloads" button. Tab and Shift+Tab step from one download to the next. "Show all downloads" in the downloads panel opens the downloads in the sidebar. In the original Firefox it opens the Library window, alien to everything else. Mozilla has supposedly abandoned XUL and rolls out one redesign after another: Photon, Proton, now Nova (apparently because of a [fatal flaw](https://web.archive.org/web/20100905205916/http://www.drdobbs.com/windows/225701475) in the previous ones). Yet the Library, like Page Info, has stayed a separate XUL window, straight from 2007. It goes against the whole concept.
-- **Extensions.** The list of extensions, each with a switch and a "..." menu with "Options", "Manage" and "Remove". The search filters the list, Enter searches addons.mozilla.org. At the bottom, "Manage extensions". The extensions can also be opened in the sidebar from the extensions (puzzle) panel: a button next to "Manage extensions". In the original Firefox the list of extensions exists only in the about:addons tab and the extensions panel.
-- **Firefox Translations.** The about:translations page, squeezed into a narrow column. In the original Firefox it opens only in a tab.
+- **Downloads.** As in Opera Presto, which had Downloads in its sidebar. The list of downloads with a heading, a search and a "Clear downloads" button. Tab and Shift+Tab step from one download to the next. "Show all downloads" in the downloads panel opens the sidebar, not the Library. The Library window is alien to everything else. Mozilla has supposedly abandoned XUL and rolls out one redesign after another: Photon, Proton, now Nova (apparently because of a [fatal flaw](https://web.archive.org/web/20100905205916/http://www.drdobbs.com/windows/225701475) in the previous ones). Yet the Library, like Page Info, has stayed a separate XUL window, straight from 2007. It goes against the whole concept.
+- **Extensions.** The list of extensions, each with a switch and a "..." menu with "Options", "Manage" and "Remove". The search filters the list, Enter searches addons.mozilla.org. The "Manage extensions" button at the bottom opens about:addons. The extensions can also be opened in the sidebar from the extensions (puzzle) panel: a button next to "Manage extensions". In the original Firefox the list of extensions exists only in the about:addons tab and the extensions panel.
+- **Firefox Translations.** Based on the about:translations page. In the original Firefox the built-in translator opens only in a tab.
 
-Each of them is turned on and off with a checkbox in the sidebar's customize panel, as bookmarks and history are, and is in the View → Sidebar menu. That menu's items are radio items: one panel is open at a time. In the original Firefox they're checkboxes, as if several could be ticked.
+All the new panels, like the original ones, are turned on and off with checkboxes in the sidebar's customize panel and are in the View → Sidebar menu. That menu's items are radio items: one panel is open at a time. In the original Firefox they're checkboxes, as if several could be ticked.
 
-Light theme:
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/p-customize-en-light.png"><img alt="Customize sidebar, light theme" src="images/p-customize-en-light.png"></a></td><td><a href="images/p-customize-en-dark.png"><img alt="Customize sidebar, dark theme" src="images/p-customize-en-dark.png"></a></td></tr>
+</table>
 
-<a href="images/p-customize-en-light.png"><img alt="Customize sidebar, light theme" src="images/p-customize-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/p-customize-en-dark.png"><img alt="Customize sidebar, dark theme" src="images/p-customize-en-dark.png"></a>
-
-Light theme:
-
-<a href="images/new-sidebar-en-light.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, light theme" src="images/new-sidebar-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/new-sidebar-en-dark.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, dark theme" src="images/new-sidebar-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/new-sidebar-en-light.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, light theme" src="images/new-sidebar-en-light.png"></a></td><td><a href="images/new-sidebar-en-dark.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, dark theme" src="images/new-sidebar-en-dark.png"></a></td></tr>
+</table>
 
 ### Buttons above the sidebar
 
@@ -179,19 +185,16 @@ Beside or in a row, with horizontal or vertical tabs, the sidebar's first button
 
 On the left the buttons beside the sidebar, on the right in a row above it.
 
-Light theme:
-
-<a href="images/launcher-en-light.png"><img alt="The sidebar's buttons beside it and in a row above it, light theme" src="images/launcher-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/launcher-en-dark.png"><img alt="The sidebar's buttons beside it and in a row above it, dark theme" src="images/launcher-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/launcher-en-light.png"><img alt="The sidebar's buttons beside it and in a row above it, light theme" src="images/launcher-en-light.png"></a></td><td><a href="images/launcher-en-dark.png"><img alt="The sidebar's buttons beside it and in a row above it, dark theme" src="images/launcher-en-dark.png"></a></td></tr>
+</table>
 
 ## Passwords
 
 In the original Firefox passwords live in two places, apparently made by different teams in different years: in the sidebar (the new one) and on the about:logins page (the old one). Even their searches are separate: the same query can find different things in the panel and on the page. Both have huge cards and lots of air: on a 27" 2K monitor the sidebar fits four passwords.
 
-The original Firefox on the left, MyFox tweaks on the right: about:logins and the passwords in the sidebar.
+about:logins and the passwords in the sidebar:
 
 Light theme:
 
@@ -210,37 +213,28 @@ Dark theme:
 - Rows aren't buttons. In the original Firefox a click on a row copies the username or the password, and a click on the site opens it, though nothing shows that. In MyFox tweaks each row has its own buttons, shown while the pointer is on the row: "open" and "copy" for the site (the full address), "copy" for the username, "show" and "copy" for the password. After a copy the button shows a check mark and "Copied" for two seconds. The card and the row under the pointer are lit.
 - "Edit" is a pencil in the card's top left corner, shown on hover.
 
-A card, the pointer on the username row: the original Firefox on the left, MyFox tweaks on the right.
+A card, the pointer on the username row:
 
-Light theme:
-
-<a href="images/pw-card-en-light.png"><img alt="A password card under the pointer, light theme" src="images/pw-card-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/pw-card-en-dark.png"><img alt="A password card under the pointer, dark theme" src="images/pw-card-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/pw-card-en-light.png"><img alt="A password card under the pointer, light theme" src="images/pw-card-en-light.png"></a></td><td><a href="images/pw-card-en-dark.png"><img alt="A password card under the pointer, dark theme" src="images/pw-card-en-dark.png"></a></td></tr>
+</table>
 
 - Alerts (a breached site, a vulnerable password, no username): the label of the row with the problem is highlighted, a breach in red, the rest in orange, and the "View alert" bar is a row of the card with a quiet tint. In the original Firefox it's a dark orange block across the card with big bold text. The alerts themselves, opened with the arrow, have no bright blocks either.
 
-Alerts: the original Firefox on the left, MyFox tweaks on the right.
+Alerts:
 
-Light theme:
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/pw-alerts-en-light.png"><img alt="Passwords with alerts, light theme" src="images/pw-alerts-en-light.png"></a></td><td><a href="images/pw-alerts-en-dark.png"><img alt="Passwords with alerts, dark theme" src="images/pw-alerts-en-dark.png"></a></td></tr>
+</table>
 
-<a href="images/pw-alerts-en-light.png"><img alt="Passwords with alerts, light theme" src="images/pw-alerts-en-light.png"></a>
+Opened alerts:
 
-Dark theme:
-
-<a href="images/pw-alerts-en-dark.png"><img alt="Passwords with alerts, dark theme" src="images/pw-alerts-en-dark.png"></a>
-
-Opened alerts: the original Firefox on the left, MyFox tweaks on the right.
-
-Light theme:
-
-<a href="images/pw-alert-en-light.png"><img alt="A password's alerts, light theme" src="images/pw-alert-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/pw-alert-en-dark.png"><img alt="A password's alerts, dark theme" src="images/pw-alert-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/pw-alert-en-light.png"><img alt="A password's alerts, light theme" src="images/pw-alert-en-light.png"></a></td><td><a href="images/pw-alert-en-dark.png"><img alt="A password's alerts, dark theme" src="images/pw-alert-en-dark.png"></a></td></tr>
+</table>
 
 - While something is searched for, the line under All / Alerts says how many were found. The original Firefox doesn't show that anywhere.
 - The "..." menu has "Remove found passwords": it removes what the search found, after a confirmation.
@@ -248,13 +242,10 @@ Dark theme:
 
 Selecting several passwords (MyFox tweaks only):
 
-Light theme:
-
-<a href="images/pw-select-en-light.png"><img alt="Selecting several passwords, light theme" src="images/pw-select-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/pw-select-en-dark.png"><img alt="Selecting several passwords, dark theme" src="images/pw-select-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/pw-select-en-light.png"><img alt="Selecting several passwords, light theme" src="images/pw-select-en-light.png"></a></td><td><a href="images/pw-select-en-dark.png"><img alt="Selecting several passwords, dark theme" src="images/pw-select-en-dark.png"></a></td></tr>
+</table>
 
 ### about:logins
 
@@ -277,13 +268,10 @@ The original Firefox draws context menus and bookmarks menus in system colors, a
 
 The tab context menu:
 
-Light theme:
-
-<a href="images/ctx-en-light.png"><img alt="The tab context menu, light theme" src="images/ctx-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/ctx-en-dark.png"><img alt="The tab context menu, dark theme" src="images/ctx-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/ctx-en-light.png"><img alt="The tab context menu, light theme" src="images/ctx-en-light.png"></a></td><td><a href="images/ctx-en-dark.png"><img alt="The tab context menu, dark theme" src="images/ctx-en-dark.png"></a></td></tr>
+</table>
 
 The downloads panel:
 
@@ -307,13 +295,10 @@ Dark theme:
 
 The main menu:
 
-Light theme:
-
-<a href="images/appmenu-en-light.png"><img alt="The main menu, light theme" src="images/appmenu-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/appmenu-en-dark.png"><img alt="The main menu, dark theme" src="images/appmenu-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/appmenu-en-light.png"><img alt="The main menu, light theme" src="images/appmenu-en-light.png"></a></td><td><a href="images/appmenu-en-dark.png"><img alt="The main menu, dark theme" src="images/appmenu-en-dark.png"></a></td></tr>
+</table>
 
 ## Address bar
 
@@ -321,7 +306,7 @@ The original Firefox opens the address bar's dropdown as a floating rounded card
 
 - Suggestions span the dropdown's width. In the original Firefox they have side margins and a pill highlight.
 - The search engine button at the start of the address bar is a small plate, like the "Firefox" badge. In the original Firefox it's a gray pill.
-- The address bar itself is lower.
+- The address bar itself is thinner.
 
 Light theme:
 
@@ -343,13 +328,10 @@ MyFox themes only.
 
 The toolbar's menu:
 
-Light theme:
-
-<a href="images/menucheck-en-light.png"><img alt="Checkboxes in the toolbar's menu, light theme" src="images/menucheck-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/menucheck-en-dark.png"><img alt="Checkboxes in the toolbar's menu, dark theme" src="images/menucheck-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/menucheck-en-light.png"><img alt="Checkboxes in the toolbar's menu, light theme" src="images/menucheck-en-light.png"></a></td><td><a href="images/menucheck-en-dark.png"><img alt="Checkboxes in the toolbar's menu, dark theme" src="images/menucheck-en-dark.png"></a></td></tr>
+</table>
 
 ## Firefox's pages
 
@@ -383,19 +365,23 @@ Since these XUL windows haven't gone anywhere, MyFox tweaks at least brings them
 - Fields, buttons and lists are as in the rest of the interface: no frames, 5px rounding, 26px high. In the original Firefox fields have a 12px radius and a bright frame, and the system draws the buttons.
 - Trees have no dotted frame round the current row, and the selected row is lit with a quiet fill, not the system accent.
 
-The Library, light theme:
+The Library:
+
+Light theme:
 
 <a href="images/library-en-light.png"><img alt="The Library, light theme" src="images/library-en-light.png"></a>
 
-The Library, dark theme:
+Dark theme:
 
 <a href="images/library-en-dark.png"><img alt="The Library, dark theme" src="images/library-en-dark.png"></a>
 
-Page Info, light theme:
+Page Info:
+
+Light theme:
 
 <a href="images/pageinfo-en-light.png"><img alt="Page Info, light theme" src="images/pageinfo-en-light.png"></a>
 
-Page Info, dark theme:
+Dark theme:
 
 <a href="images/pageinfo-en-dark.png"><img alt="Page Info, dark theme" src="images/pageinfo-en-dark.png"></a>
 
@@ -403,13 +389,10 @@ Page Info, dark theme:
 
 The page about MyFox tweaks. It opens from the "Help" → "About MyFox tweaks" menu. It has the version, the changelog, links and MyFox tweaks' settings.
 
-Light theme:
-
-<a href="images/about-en-light.png"><img alt="about:myfox, light theme" src="images/about-en-light.png"></a>
-
-Dark theme:
-
-<a href="images/about-en-dark.png"><img alt="about:myfox, dark theme" src="images/about-en-dark.png"></a>
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/about-en-light.png"><img alt="about:myfox, light theme" src="images/about-en-light.png"></a></td><td><a href="images/about-en-dark.png"><img alt="about:myfox, dark theme" src="images/about-en-dark.png"></a></td></tr>
+</table>
 
 ## First run
 
