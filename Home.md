@@ -401,6 +401,7 @@ When Firefox with MyFox tweaks starts in a profile for the first time, the tweak
 - Firefox's AI features are turned off: the chatbot in the sidebar, key points in link previews, smart tab groups, image descriptions in PDFs. Page translation stays on: Firefox translates right on the computer, the page's text isn't sent anywhere.
 - Sending technical and usage data to Mozilla, taking part in studies and personalized extension recommendations are turned off.
 - On the new tab page recommended stories and sponsored shortcuts and content are turned off.
+- DNS over HTTPS through Cloudflare is on, in the "Increased protection" mode: when it fails, Firefox falls back to the ordinary DNS. It is turned off in Firefox's settings: "Privacy & Security" → "DNS over HTTPS". When installing through MyFox it can be left off: the "DNS over HTTPS" checkbox or the `--no-doh` flag.
 - The compact density is on.
 - On the navigation bar Back and Forward stand before the address bar, Reload after it, and there's no Home button.
 - The bookmarks toolbar is always shown. In the original Firefox it shows only on a new tab.
