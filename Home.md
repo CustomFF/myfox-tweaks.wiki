@@ -403,6 +403,7 @@ When Firefox with MyFox tweaks starts in a profile for the first time, the tweak
 - On the new tab page recommended stories and sponsored shortcuts and content are turned off.
 - DNS over HTTPS through Cloudflare is on, in the "Increased protection" mode: when it fails, Firefox falls back to the ordinary DNS. It is turned off in Firefox's settings: "Privacy & Security" → "DNS over HTTPS". When installing through MyFox it can be left off: the "DNS over HTTPS" checkbox or the `--no-doh` flag.
 - The compact density is on.
+- An image's context menu has "View Image Info": Page Info on its Media tab, for that image. In the original Firefox this item is hidden.
 - On the navigation bar Back and Forward stand before the address bar, Reload after it, and there's no Home button.
 - The bookmarks toolbar is always shown. In the original Firefox it shows only on a new tab.
 - Two bookmarks are added to the bookmarks toolbar, as icons without labels: "Advanced settings" (about:config) and "Add bookmarklets".
