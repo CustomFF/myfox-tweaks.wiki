@@ -394,6 +394,13 @@ The page about MyFox tweaks. It opens from the "Help" → "About MyFox tweaks" m
 <tr><td><a href="images/about-en-light.png"><img alt="about:myfox, light theme" src="images/about-en-light.png"></a></td><td><a href="images/about-en-dark.png"><img alt="about:myfox, dark theme" src="images/about-en-dark.png"></a></td></tr>
 </table>
 
+The "Updates" section shows which versions of MyFox tweaks and MyFox are installed and which are out, and what changed in the newer ones. If Firefox was installed through MyFox 1.2.2 or newer, the "Install updates" button installs them, and then the page offers to restart Firefox.
+
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/about-updates-en-light.png"><img alt="about:myfox, "Updates", light theme" src="images/about-updates-en-light.png"></a></td><td><a href="images/about-updates-en-dark.png"><img alt="about:myfox, "Updates", dark theme" src="images/about-updates-en-dark.png"></a></td></tr>
+</table>
+
 ## First run
 
 When Firefox with MyFox tweaks starts in a profile for the first time, the tweaks change a few Firefox settings in that profile. This happens only on the first run: if you later change one of these settings back in Firefox's settings or in about:config, the tweaks leave it alone.
