@@ -398,7 +398,14 @@ The "Updates" section shows which versions of MyFox tweaks and MyFox are install
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/about-updates-en-light.png"><img alt="about:myfox, "Updates", light theme" src="images/about-updates-en-light.png"></a></td><td><a href="images/about-updates-en-dark.png"><img alt="about:myfox, "Updates", dark theme" src="images/about-updates-en-dark.png"></a></td></tr>
+<tr><td><a href="images/about-updates-en-light.png"><img alt="about:myfox, “Updates”, light theme" src="images/about-updates-en-light.png"></a></td><td><a href="images/about-updates-en-dark.png"><img alt="about:myfox, “Updates”, dark theme" src="images/about-updates-en-dark.png"></a></td></tr>
+</table>
+
+The "Profiles" section shows MyFox's profiles: which one is the default, when each was last used and where it was imported from. A profile can be launched in a window of its own, get the tweaks put in or be made the default. "Import from another Firefox" shows the profiles of other Firefox installs. With MyFox 1.2.3 or newer any of them can be copied or moved into a new MyFox profile right from here: MyFox closes Firefox, imports the profile and starts Firefox again, and the copy gets the MyFox theme, light or dark like the original profile's.
+
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/about-profiles-en-light.png"><img alt="about:myfox, “Profiles”, importing, light theme" src="images/about-profiles-en-light.png"></a></td><td><a href="images/about-profiles-en-dark.png"><img alt="about:myfox, “Profiles”, importing, dark theme" src="images/about-profiles-en-dark.png"></a></td></tr>
 </table>
 
 ## First run
@@ -409,6 +416,7 @@ When Firefox with MyFox tweaks starts in a profile for the first time, the tweak
 - Sending technical and usage data to Mozilla, taking part in studies and personalized extension recommendations are turned off.
 - On the new tab page recommended stories and sponsored shortcuts and content are turned off.
 - DNS over HTTPS through Cloudflare is on, in the "Increased protection" mode: when it fails, Firefox falls back to the ordinary DNS. It is turned off in Firefox's settings: "Privacy & Security" → "DNS over HTTPS". When installing through MyFox it can be left off: the "DNS over HTTPS" checkbox or the `--no-doh` flag.
+- Firefox's built-in VPN and its toolbar button are off, unless you turned the VPN on yourself: Mozilla switches it on remotely, so a profile imported from a regular Firefox may have it on.
 - The compact density is on.
 - An image's context menu has "View Image Info": Page Info on its Media tab, for that image. In the original Firefox this item is hidden.
 - On the navigation bar Back and Forward stand before the address bar, Reload after it, and there's no Home button.
