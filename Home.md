@@ -394,18 +394,18 @@ The page about MyFox tweaks. It opens from the "Help" → "About MyFox tweaks" m
 <tr><td><a href="images/about-en-light.png"><img alt="about:myfox, light theme" src="images/about-en-light.png"></a></td><td><a href="images/about-en-dark.png"><img alt="about:myfox, dark theme" src="images/about-en-dark.png"></a></td></tr>
 </table>
 
-The "Updates" section shows which versions of MyFox tweaks and MyFox are installed and which are out, and what changed in the newer ones. If Firefox was installed through MyFox 1.2.2 or newer, the "Install updates" button installs them, and then the page offers to restart Firefox.
+The "Updates" section shows which versions of MyFox tweaks and MyFox are installed and which are out, and what changed in the newer ones. With MyFox 1.2.4 or newer the "Check for updates" button asks MyFox what's new for the tweaks, the themes, the bookmarklets and MyFox itself, and the page shows the last answer on every visit without going online. The "Install updates" button installs them, and then the page offers to restart Firefox.
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
 <tr><td><a href="images/about-updates-en-light.png"><img alt="about:myfox, “Updates”, light theme" src="images/about-updates-en-light.png"></a></td><td><a href="images/about-updates-en-dark.png"><img alt="about:myfox, “Updates”, dark theme" src="images/about-updates-en-dark.png"></a></td></tr>
 </table>
 
-The "Profiles" section shows MyFox's profiles: which one is the default, when each was last used and where it was imported from. A profile can be launched in a window of its own, get the tweaks put in or be made the default. "Import from another Firefox" shows the profiles of other Firefox installs. With MyFox 1.2.3 or newer any of them can be copied or moved into a new MyFox profile right from here: MyFox closes Firefox, imports the profile and starts Firefox again, and the copy gets the MyFox theme, light or dark like the original profile's.
+The "Profiles" section shows MyFox's profiles: which one is the default, when each was last used and where it was imported from. A profile can be launched in a window of its own, get the tweaks put in or be made the default. With MyFox 1.4.0 or newer "New profile" makes one right from here, with a name and opened at once if wanted, and the profiles MyFox made can be renamed and deleted without closing Firefox. "Import from another Firefox" shows the profiles of other Firefox installs: any of them can be copied or moved into a new MyFox profile, and the copy gets the MyFox theme, light or dark like the original profile's.
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/about-profiles-en-light.png"><img alt="about:myfox, “Profiles”, importing, light theme" src="images/about-profiles-en-light.png"></a></td><td><a href="images/about-profiles-en-dark.png"><img alt="about:myfox, “Profiles”, importing, dark theme" src="images/about-profiles-en-dark.png"></a></td></tr>
+<tr><td><a href="images/about-profiles-en-light.png"><img alt="about:myfox, “Profiles”, light theme" src="images/about-profiles-en-light.png"></a></td><td><a href="images/about-profiles-en-dark.png"><img alt="about:myfox, “Profiles”, dark theme" src="images/about-profiles-en-dark.png"></a></td></tr>
 </table>
 
 ## First run
@@ -417,6 +417,7 @@ When Firefox with MyFox tweaks starts in a profile for the first time, the tweak
 - On the new tab page recommended stories and sponsored shortcuts and content are turned off.
 - DNS over HTTPS through Cloudflare is on, in the "Increased protection" mode: when it fails, Firefox falls back to the ordinary DNS. It is turned off in Firefox's settings: "Privacy & Security" → "DNS over HTTPS". When installing through MyFox it can be left off: the "DNS over HTTPS" checkbox or the `--no-doh` flag.
 - Firefox's built-in VPN and its toolbar button are off, unless you turned the VPN on yourself: Mozilla switches it on remotely, so a profile imported from a regular Firefox may have it on.
+- Sponsored suggestions in the address bar (Firefox Suggest; Mozilla shows them only in some countries) are off.
 - The compact density is on.
 - An image's context menu has "View Image Info": Page Info on its Media tab, for that image. In the original Firefox this item is hidden.
 - On the navigation bar Back and Forward stand before the address bar, Reload after it, and there's no Home button.
