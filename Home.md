@@ -67,7 +67,7 @@ Dark theme:
 
 ### Containers
 
-In the original Firefox a container tab is marked with a straight line in the container's color. It doesn't follow the tab's rounded corners, and between vertical tabs it looks like a separator. In MyFox tweaks a horizontal tab's line in the container color runs along its top and bends round its corners, a vertical one is tinted with a gradient from its outer edge. When a container tab is selected, the window takes a faint tint of its color: you can see which container the page is in.
+In the original Firefox a container tab is marked with a straight line in the container's color. It doesn't follow the tab's rounded corners, and between vertical tabs it looks like a separator. In MyFox tweaks a horizontal tab's line in the container color runs along its top and bends round its corners, a vertical one has the same line along its outer side (a gradient from that side instead is a setting in about:myfox). When a container tab is selected, the window takes a faint tint of its color: you can see which container the page is in.
 
 Horizontal tabs:
 
