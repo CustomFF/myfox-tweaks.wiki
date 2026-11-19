@@ -20,11 +20,11 @@ The overall look:
 
 Light theme:
 
-<a href="images/readme-en-light.png"><img alt="Firefox before and after MyFox tweaks, light theme" src="images/readme-en-light.png"></a>
+<a href="images/readme-en-light.png"><img alt="Firefox before and after MyFox tweaks, light theme" src="images/thumb/readme-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/readme-en-dark.png"><img alt="Firefox before and after MyFox tweaks, dark theme" src="images/readme-en-dark.png"></a>
+<a href="images/readme-en-dark.png"><img alt="Firefox before and after MyFox tweaks, dark theme" src="images/thumb/readme-en-dark.webp"></a>
 
 ## The whole interface
 
@@ -44,7 +44,7 @@ The theme is switched on about:myfox, "Settings" → "Appearance". The websites'
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/about-settings-en-light.png"><img alt="about:myfox, Settings → Appearance, light theme" src="images/about-settings-en-light.png"></a></td><td><a href="images/about-settings-en-dark.png"><img alt="about:myfox, Settings → Appearance, dark theme" src="images/about-settings-en-dark.png"></a></td></tr>
+<tr><td><a href="images/about-settings-en-light.png"><img alt="about:myfox, Settings → Appearance, light theme" src="images/thumb/about-settings-en-light.webp"></a></td><td><a href="images/about-settings-en-dark.png"><img alt="about:myfox, Settings → Appearance, dark theme" src="images/thumb/about-settings-en-dark.webp"></a></td></tr>
 </table>
 
 ## Tabs
@@ -59,11 +59,11 @@ The theme is switched on about:myfox, "Settings" → "Appearance". The websites'
 
 Light theme:
 
-<a href="images/tabs-en-light.png"><img alt="Tabs, light theme" src="images/tabs-en-light.png"></a>
+<a href="images/tabs-en-light.png"><img alt="Tabs, light theme" src="images/thumb/tabs-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/tabs-en-dark.png"><img alt="Tabs, dark theme" src="images/tabs-en-dark.png"></a>
+<a href="images/tabs-en-dark.png"><img alt="Tabs, dark theme" src="images/thumb/tabs-en-dark.webp"></a>
 
 ### Containers
 
@@ -73,17 +73,17 @@ Horizontal tabs:
 
 Light theme:
 
-<a href="images/hcontainers-en-light.png"><img alt="Container tabs, light theme" src="images/hcontainers-en-light.png"></a>
+<a href="images/hcontainers-en-light.png"><img alt="Container tabs, light theme" src="images/thumb/hcontainers-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/hcontainers-en-dark.png"><img alt="Container tabs, dark theme" src="images/hcontainers-en-dark.png"></a>
+<a href="images/hcontainers-en-dark.png"><img alt="Container tabs, dark theme" src="images/thumb/hcontainers-en-dark.webp"></a>
 
 Vertical tabs:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/vcontainers-en-light.png"><img alt="Vertical container tabs, light theme" src="images/vcontainers-en-light.png"></a></td><td><a href="images/vcontainers-en-dark.png"><img alt="Vertical container tabs, dark theme" src="images/vcontainers-en-dark.png"></a></td></tr>
+<tr><td><a href="images/vcontainers-en-light.png"><img alt="Vertical container tabs, light theme" src="images/thumb/vcontainers-en-light.webp"></a></td><td><a href="images/vcontainers-en-dark.png"><img alt="Vertical container tabs, dark theme" src="images/thumb/vcontainers-en-dark.webp"></a></td></tr>
 </table>
 
 ### Groups
@@ -92,11 +92,11 @@ In the original Firefox a group is a line in the group's color under its tabs. I
 
 Light theme:
 
-<a href="images/groups-en-light.png"><img alt="A tab group and a container tab, light theme" src="images/groups-en-light.png"></a>
+<a href="images/groups-en-light.png"><img alt="A tab group and a container tab, light theme" src="images/thumb/groups-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/groups-en-dark.png"><img alt="A tab group and a container tab, dark theme" src="images/groups-en-dark.png"></a>
+<a href="images/groups-en-dark.png"><img alt="A tab group and a container tab, dark theme" src="images/thumb/groups-en-dark.webp"></a>
 
 ### Vertical tabs
 
@@ -109,14 +109,14 @@ When vertical tabs are turned on, the original Firefox repaints the whole window
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/vertical-en-light.png"><img alt="Vertical tabs, light theme" src="images/vertical-en-light.png"></a></td><td><a href="images/vertical-en-dark.png"><img alt="Vertical tabs, dark theme" src="images/vertical-en-dark.png"></a></td></tr>
+<tr><td><a href="images/vertical-en-light.png"><img alt="Vertical tabs, light theme" src="images/thumb/vertical-en-light.webp"></a></td><td><a href="images/vertical-en-dark.png"><img alt="Vertical tabs, dark theme" src="images/thumb/vertical-en-dark.webp"></a></td></tr>
 </table>
 
 The sidebar collapsed to icons:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/vcollapsed-en-light.png"><img alt="Vertical tabs, sidebar collapsed to icons, light theme" src="images/vcollapsed-en-light.png"></a></td><td><a href="images/vcollapsed-en-dark.png"><img alt="Vertical tabs, sidebar collapsed to icons, dark theme" src="images/vcollapsed-en-dark.png"></a></td></tr>
+<tr><td><a href="images/vcollapsed-en-light.png"><img alt="Vertical tabs, sidebar collapsed to icons, light theme" src="images/thumb/vcollapsed-en-light.webp"></a></td><td><a href="images/vcollapsed-en-dark.png"><img alt="Vertical tabs, sidebar collapsed to icons, dark theme" src="images/thumb/vcollapsed-en-dark.webp"></a></td></tr>
 </table>
 
 ### Split view
@@ -125,11 +125,11 @@ In the original Firefox the pages have their own margins and frames, and the pai
 
 Light theme:
 
-<a href="images/split-en-light.png"><img alt="Split view, light theme" src="images/split-en-light.png"></a>
+<a href="images/split-en-light.png"><img alt="Split view, light theme" src="images/thumb/split-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/split-en-dark.png"><img alt="Split view, dark theme" src="images/split-en-dark.png"></a>
+<a href="images/split-en-dark.png"><img alt="Split view, dark theme" src="images/thumb/split-en-dark.webp"></a>
 
 ## Window and toolbars
 
@@ -153,10 +153,10 @@ Bookmarks, history, tabs from other devices and passwords:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/p-bookmarks-en-light.png"><img alt="Bookmarks, light theme" src="images/p-bookmarks-en-light.png"></a></td><td><a href="images/p-bookmarks-en-dark.png"><img alt="Bookmarks, dark theme" src="images/p-bookmarks-en-dark.png"></a></td></tr>
-<tr><td><a href="images/p-history-en-light.png"><img alt="History, light theme" src="images/p-history-en-light.png"></a></td><td><a href="images/p-history-en-dark.png"><img alt="History, dark theme" src="images/p-history-en-dark.png"></a></td></tr>
-<tr><td><a href="images/p-synced-en-light.png"><img alt="Tabs from other devices, light theme" src="images/p-synced-en-light.png"></a></td><td><a href="images/p-synced-en-dark.png"><img alt="Tabs from other devices, dark theme" src="images/p-synced-en-dark.png"></a></td></tr>
-<tr><td><a href="images/p-passwords-en-light.png"><img alt="Passwords, light theme" src="images/p-passwords-en-light.png"></a></td><td><a href="images/p-passwords-en-dark.png"><img alt="Passwords, dark theme" src="images/p-passwords-en-dark.png"></a></td></tr>
+<tr><td><a href="images/p-bookmarks-en-light.png"><img alt="Bookmarks, light theme" src="images/thumb/p-bookmarks-en-light.webp"></a></td><td><a href="images/p-bookmarks-en-dark.png"><img alt="Bookmarks, dark theme" src="images/thumb/p-bookmarks-en-dark.webp"></a></td></tr>
+<tr><td><a href="images/p-history-en-light.png"><img alt="History, light theme" src="images/thumb/p-history-en-light.webp"></a></td><td><a href="images/p-history-en-dark.png"><img alt="History, dark theme" src="images/thumb/p-history-en-dark.webp"></a></td></tr>
+<tr><td><a href="images/p-synced-en-light.png"><img alt="Tabs from other devices, light theme" src="images/thumb/p-synced-en-light.webp"></a></td><td><a href="images/p-synced-en-dark.png"><img alt="Tabs from other devices, dark theme" src="images/thumb/p-synced-en-dark.webp"></a></td></tr>
+<tr><td><a href="images/p-passwords-en-light.png"><img alt="Passwords, light theme" src="images/thumb/p-passwords-en-light.webp"></a></td><td><a href="images/p-passwords-en-dark.png"><img alt="Passwords, dark theme" src="images/thumb/p-passwords-en-dark.webp"></a></td></tr>
 </table>
 
 ### New in the sidebar
@@ -169,12 +169,12 @@ All the new panels, like the original ones, are turned on and off with checkboxe
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/p-customize-en-light.png"><img alt="Customize sidebar, light theme" src="images/p-customize-en-light.png"></a></td><td><a href="images/p-customize-en-dark.png"><img alt="Customize sidebar, dark theme" src="images/p-customize-en-dark.png"></a></td></tr>
+<tr><td><a href="images/p-customize-en-light.png"><img alt="Customize sidebar, light theme" src="images/thumb/p-customize-en-light.webp"></a></td><td><a href="images/p-customize-en-dark.png"><img alt="Customize sidebar, dark theme" src="images/thumb/p-customize-en-dark.webp"></a></td></tr>
 </table>
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/new-sidebar-en-light.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, light theme" src="images/new-sidebar-en-light.png"></a></td><td><a href="images/new-sidebar-en-dark.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, dark theme" src="images/new-sidebar-en-dark.png"></a></td></tr>
+<tr><td><a href="images/new-sidebar-en-light.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, light theme" src="images/thumb/new-sidebar-en-light.webp"></a></td><td><a href="images/new-sidebar-en-dark.png"><img alt="Downloads, Extensions and Firefox Translations in the sidebar, dark theme" src="images/thumb/new-sidebar-en-dark.webp"></a></td></tr>
 </table>
 
 ### Buttons above the sidebar
@@ -187,7 +187,7 @@ On the left the buttons beside the sidebar, on the right in a row above it.
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/launcher-en-light.png"><img alt="The sidebar's buttons beside it and in a row above it, light theme" src="images/launcher-en-light.png"></a></td><td><a href="images/launcher-en-dark.png"><img alt="The sidebar's buttons beside it and in a row above it, dark theme" src="images/launcher-en-dark.png"></a></td></tr>
+<tr><td><a href="images/launcher-en-light.png"><img alt="The sidebar's buttons beside it and in a row above it, light theme" src="images/thumb/launcher-en-light.webp"></a></td><td><a href="images/launcher-en-dark.png"><img alt="The sidebar's buttons beside it and in a row above it, dark theme" src="images/thumb/launcher-en-dark.webp"></a></td></tr>
 </table>
 
 ## Passwords
@@ -198,11 +198,11 @@ about:logins and the passwords in the sidebar:
 
 Light theme:
 
-<a href="images/pw-whole-en-light.png"><img alt="about:logins and the passwords in the sidebar, light theme" src="images/pw-whole-en-light.png"></a>
+<a href="images/pw-whole-en-light.png"><img alt="about:logins and the passwords in the sidebar, light theme" src="images/thumb/pw-whole-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/pw-whole-en-dark.png"><img alt="about:logins and the passwords in the sidebar, dark theme" src="images/pw-whole-en-dark.png"></a>
+<a href="images/pw-whole-en-dark.png"><img alt="about:logins and the passwords in the sidebar, dark theme" src="images/thumb/pw-whole-en-dark.webp"></a>
 
 ### In the sidebar
 
@@ -217,7 +217,7 @@ A card, the pointer on the username row:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/pw-card-en-light.png"><img alt="A password card under the pointer, light theme" src="images/pw-card-en-light.png"></a></td><td><a href="images/pw-card-en-dark.png"><img alt="A password card under the pointer, dark theme" src="images/pw-card-en-dark.png"></a></td></tr>
+<tr><td><a href="images/pw-card-en-light.png"><img alt="A password card under the pointer, light theme" src="images/thumb/pw-card-en-light.webp"></a></td><td><a href="images/pw-card-en-dark.png"><img alt="A password card under the pointer, dark theme" src="images/thumb/pw-card-en-dark.webp"></a></td></tr>
 </table>
 
 - Alerts (a breached site, a vulnerable password, no username): the label of the row with the problem is highlighted, a breach in red, the rest in orange, and the "View alert" bar is a row of the card with a quiet tint. In the original Firefox it's a dark orange block across the card with big bold text. The alerts themselves, opened with the arrow, have no bright blocks either.
@@ -226,14 +226,14 @@ Alerts:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/pw-alerts-en-light.png"><img alt="Passwords with alerts, light theme" src="images/pw-alerts-en-light.png"></a></td><td><a href="images/pw-alerts-en-dark.png"><img alt="Passwords with alerts, dark theme" src="images/pw-alerts-en-dark.png"></a></td></tr>
+<tr><td><a href="images/pw-alerts-en-light.png"><img alt="Passwords with alerts, light theme" src="images/thumb/pw-alerts-en-light.webp"></a></td><td><a href="images/pw-alerts-en-dark.png"><img alt="Passwords with alerts, dark theme" src="images/thumb/pw-alerts-en-dark.webp"></a></td></tr>
 </table>
 
 Opened alerts:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/pw-alert-en-light.png"><img alt="A password's alerts, light theme" src="images/pw-alert-en-light.png"></a></td><td><a href="images/pw-alert-en-dark.png"><img alt="A password's alerts, dark theme" src="images/pw-alert-en-dark.png"></a></td></tr>
+<tr><td><a href="images/pw-alert-en-light.png"><img alt="A password's alerts, light theme" src="images/thumb/pw-alert-en-light.webp"></a></td><td><a href="images/pw-alert-en-dark.png"><img alt="A password's alerts, dark theme" src="images/thumb/pw-alert-en-dark.webp"></a></td></tr>
 </table>
 
 - While something is searched for, the line under All / Alerts says how many were found. The original Firefox doesn't show that anywhere.
@@ -244,7 +244,7 @@ Selecting several passwords (MyFox tweaks only):
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/pw-select-en-light.png"><img alt="Selecting several passwords, light theme" src="images/pw-select-en-light.png"></a></td><td><a href="images/pw-select-en-dark.png"><img alt="Selecting several passwords, dark theme" src="images/pw-select-en-dark.png"></a></td></tr>
+<tr><td><a href="images/pw-select-en-light.png"><img alt="Selecting several passwords, light theme" src="images/thumb/pw-select-en-light.webp"></a></td><td><a href="images/pw-select-en-dark.png"><img alt="Selecting several passwords, dark theme" src="images/thumb/pw-select-en-dark.webp"></a></td></tr>
 </table>
 
 ### about:logins
@@ -270,34 +270,34 @@ The tab context menu:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/ctx-en-light.png"><img alt="The tab context menu, light theme" src="images/ctx-en-light.png"></a></td><td><a href="images/ctx-en-dark.png"><img alt="The tab context menu, dark theme" src="images/ctx-en-dark.png"></a></td></tr>
+<tr><td><a href="images/ctx-en-light.png"><img alt="The tab context menu, light theme" src="images/thumb/ctx-en-light.webp"></a></td><td><a href="images/ctx-en-dark.png"><img alt="The tab context menu, dark theme" src="images/thumb/ctx-en-dark.webp"></a></td></tr>
 </table>
 
 The downloads panel:
 
 Light theme:
 
-<a href="images/dlmenu-en-light.png"><img alt="The downloads panel, light theme" src="images/dlmenu-en-light.png"></a>
+<a href="images/dlmenu-en-light.png"><img alt="The downloads panel, light theme" src="images/thumb/dlmenu-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/dlmenu-en-dark.png"><img alt="The downloads panel, dark theme" src="images/dlmenu-en-dark.png"></a>
+<a href="images/dlmenu-en-dark.png"><img alt="The downloads panel, dark theme" src="images/thumb/dlmenu-en-dark.webp"></a>
 
 The extensions panel:
 
 Light theme:
 
-<a href="images/extmenu-en-light.png"><img alt="The extensions panel, light theme" src="images/extmenu-en-light.png"></a>
+<a href="images/extmenu-en-light.png"><img alt="The extensions panel, light theme" src="images/thumb/extmenu-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/extmenu-en-dark.png"><img alt="The extensions panel, dark theme" src="images/extmenu-en-dark.png"></a>
+<a href="images/extmenu-en-dark.png"><img alt="The extensions panel, dark theme" src="images/thumb/extmenu-en-dark.webp"></a>
 
 The main menu:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/appmenu-en-light.png"><img alt="The main menu, light theme" src="images/appmenu-en-light.png"></a></td><td><a href="images/appmenu-en-dark.png"><img alt="The main menu, dark theme" src="images/appmenu-en-dark.png"></a></td></tr>
+<tr><td><a href="images/appmenu-en-light.png"><img alt="The main menu, light theme" src="images/thumb/appmenu-en-light.webp"></a></td><td><a href="images/appmenu-en-dark.png"><img alt="The main menu, dark theme" src="images/thumb/appmenu-en-dark.webp"></a></td></tr>
 </table>
 
 ## Address bar
@@ -310,11 +310,11 @@ The original Firefox opens the address bar's dropdown as a floating rounded card
 
 Light theme:
 
-<a href="images/urlbar-en-light.png"><img alt="The address bar's dropdown, light theme" src="images/urlbar-en-light.png"></a>
+<a href="images/urlbar-en-light.png"><img alt="The address bar's dropdown, light theme" src="images/thumb/urlbar-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/urlbar-en-dark.png"><img alt="The address bar's dropdown, dark theme" src="images/urlbar-en-dark.png"></a>
+<a href="images/urlbar-en-dark.png"><img alt="The address bar's dropdown, dark theme" src="images/thumb/urlbar-en-dark.webp"></a>
 
 ## Buttons and fields
 
@@ -330,7 +330,7 @@ The toolbar's menu:
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/menucheck-en-light.png"><img alt="Checkboxes in the toolbar's menu, light theme" src="images/menucheck-en-light.png"></a></td><td><a href="images/menucheck-en-dark.png"><img alt="Checkboxes in the toolbar's menu, dark theme" src="images/menucheck-en-dark.png"></a></td></tr>
+<tr><td><a href="images/menucheck-en-light.png"><img alt="Checkboxes in the toolbar's menu, light theme" src="images/thumb/menucheck-en-light.webp"></a></td><td><a href="images/menucheck-en-dark.png"><img alt="Checkboxes in the toolbar's menu, dark theme" src="images/thumb/menucheck-en-dark.webp"></a></td></tr>
 </table>
 
 ## Firefox's pages
@@ -350,11 +350,11 @@ In the original Firefox the browser's pages have a 15px base font, menus and car
 
 Light theme:
 
-<a href="images/prefs-en-light.png"><img alt="Settings, light theme" src="images/prefs-en-light.png"></a>
+<a href="images/prefs-en-light.png"><img alt="Settings, light theme" src="images/thumb/prefs-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/prefs-en-dark.png"><img alt="Settings, dark theme" src="images/prefs-en-dark.png"></a>
+<a href="images/prefs-en-dark.png"><img alt="Settings, dark theme" src="images/thumb/prefs-en-dark.webp"></a>
 
 ## The Library and Page Info
 
@@ -369,21 +369,21 @@ The Library:
 
 Light theme:
 
-<a href="images/library-en-light.png"><img alt="The Library, light theme" src="images/library-en-light.png"></a>
+<a href="images/library-en-light.png"><img alt="The Library, light theme" src="images/thumb/library-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/library-en-dark.png"><img alt="The Library, dark theme" src="images/library-en-dark.png"></a>
+<a href="images/library-en-dark.png"><img alt="The Library, dark theme" src="images/thumb/library-en-dark.webp"></a>
 
 Page Info:
 
 Light theme:
 
-<a href="images/pageinfo-en-light.png"><img alt="Page Info, light theme" src="images/pageinfo-en-light.png"></a>
+<a href="images/pageinfo-en-light.png"><img alt="Page Info, light theme" src="images/thumb/pageinfo-en-light.webp"></a>
 
 Dark theme:
 
-<a href="images/pageinfo-en-dark.png"><img alt="Page Info, dark theme" src="images/pageinfo-en-dark.png"></a>
+<a href="images/pageinfo-en-dark.png"><img alt="Page Info, dark theme" src="images/thumb/pageinfo-en-dark.webp"></a>
 
 ## about:myfox
 
@@ -391,21 +391,21 @@ The page about MyFox tweaks. It opens from the "Help" → "About MyFox tweaks" m
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/about-en-light.png"><img alt="about:myfox, light theme" src="images/about-en-light.png"></a></td><td><a href="images/about-en-dark.png"><img alt="about:myfox, dark theme" src="images/about-en-dark.png"></a></td></tr>
+<tr><td><a href="images/about-en-light.png"><img alt="about:myfox, light theme" src="images/thumb/about-en-light.webp"></a></td><td><a href="images/about-en-dark.png"><img alt="about:myfox, dark theme" src="images/thumb/about-en-dark.webp"></a></td></tr>
 </table>
 
 The "Updates" section shows which versions of MyFox tweaks and MyFox are installed and which are out, and what changed in the newer ones. With MyFox 1.2.4 or newer the "Check for updates" button asks MyFox what's new for the tweaks, the themes, the bookmarklets and MyFox itself, and the page shows the last answer on every visit without going online. The "Install updates" button installs them, and then the page offers to restart Firefox.
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/about-updates-en-light.png"><img alt="about:myfox, “Updates”, light theme" src="images/about-updates-en-light.png"></a></td><td><a href="images/about-updates-en-dark.png"><img alt="about:myfox, “Updates”, dark theme" src="images/about-updates-en-dark.png"></a></td></tr>
+<tr><td><a href="images/about-updates-en-light.png"><img alt="about:myfox, “Updates”, light theme" src="images/thumb/about-updates-en-light.webp"></a></td><td><a href="images/about-updates-en-dark.png"><img alt="about:myfox, “Updates”, dark theme" src="images/thumb/about-updates-en-dark.webp"></a></td></tr>
 </table>
 
 The "Profiles" section shows MyFox's profiles: which one is the default, when each was last used and where it was imported from. A profile can be launched in a window of its own, get the tweaks put in or be made the default. With MyFox 1.4.0 or newer "New profile" makes one right from here, with a name and opened at once if wanted, and the profiles MyFox made can be renamed and deleted without closing Firefox. "Import from another Firefox" shows the profiles of other Firefox installs: any of them can be copied or moved into a new MyFox profile, and the copy gets the MyFox theme, light or dark like the original profile's.
 
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><a href="images/about-profiles-en-light.png"><img alt="about:myfox, “Profiles”, light theme" src="images/about-profiles-en-light.png"></a></td><td><a href="images/about-profiles-en-dark.png"><img alt="about:myfox, “Profiles”, dark theme" src="images/about-profiles-en-dark.png"></a></td></tr>
+<tr><td><a href="images/about-profiles-en-light.png"><img alt="about:myfox, “Profiles”, light theme" src="images/thumb/about-profiles-en-light.webp"></a></td><td><a href="images/about-profiles-en-dark.png"><img alt="about:myfox, “Profiles”, dark theme" src="images/thumb/about-profiles-en-dark.webp"></a></td></tr>
 </table>
 
 ## First run
