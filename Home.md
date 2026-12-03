@@ -67,7 +67,7 @@ Dark theme:
 
 ### Containers
 
-In the original Firefox a container tab is marked with a straight line in the container's color. It doesn't follow the tab's rounded corners, and between vertical tabs it looks like a separator. In MyFox tweaks a horizontal tab's line in the container color runs along its top and bends round its corners, a vertical one has the same line along its outer side (a gradient from that side instead is a setting in about:myfox). When a container tab is selected, the window takes a faint tint of its color: you can see which container the page is in.
+In the original Firefox a container tab is marked with a straight line in the container's color. It doesn't follow the tab's rounded corners, and between vertical tabs it looks like a separator. In MyFox tweaks a horizontal tab's line in the container color runs along its top and bends round its corners, a vertical one has the same line along its outer side. When a container tab is selected, the window takes a faint tint of its color: you can see which container the page is in.
 
 Horizontal tabs:
 
@@ -130,6 +130,28 @@ Light theme:
 Dark theme:
 
 <a href="images/split-en-dark.png"><img alt="Split view, dark theme" src="images/thumb/split-en-dark.webp"></a>
+
+### Vintage tabs
+
+A setting in about:myfox, "Settings", off by default: horizontal tabs in the style of Firefox 29–56. The selected tab has curved edges that spread at the bottom into the navigation bar, the other tabs are flat with a thin line between them, a container tab has its color in the outline. A tab group with the selected tab in it is one big tab in the group's color with its tabs inside; otherwise the group's name is on a flag standing on a line under its tabs. The colors stay the theme's.
+
+Light theme:
+
+<a href="images/vintage-en-light.png"><img alt="Vintage tabs: a container tab selected, a group and a collapsed group, light theme" src="images/thumb/vintage-en-light.webp"></a>
+
+Dark theme:
+
+<a href="images/vintage-en-dark.png"><img alt="Vintage tabs: a container tab selected, a group and a collapsed group, dark theme" src="images/thumb/vintage-en-dark.webp"></a>
+
+The selected tab in a group:
+
+Light theme:
+
+<a href="images/vintage-group-en-light.png"><img alt="Vintage tabs: the selected tab in a group, light theme" src="images/thumb/vintage-group-en-light.webp"></a>
+
+Dark theme:
+
+<a href="images/vintage-group-en-dark.png"><img alt="Vintage tabs: the selected tab in a group, dark theme" src="images/thumb/vintage-group-en-dark.webp"></a>
 
 ## Window and toolbars
 
