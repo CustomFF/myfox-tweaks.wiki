@@ -86,6 +86,13 @@ Vertical tabs:
 <tr><td><a href="images/vcontainers-en-light.png"><img alt="Vertical container tabs, light theme" src="images/thumb/vcontainers-en-light.webp"></a></td><td><a href="images/vcontainers-en-dark.png"><img alt="Vertical container tabs, dark theme" src="images/thumb/vcontainers-en-dark.webp"></a></td></tr>
 </table>
 
+"Reopen in Container" in a tab's context menu opens the tab again in the chosen container, in its own place, and closes the old one. The original Firefox's "Open in New Container Tab" leaves the old tab, a duplicate.
+
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/reopen-en-light.png"><img alt="A tab's context menu, “Reopen in Container”, light theme" src="images/thumb/reopen-en-light.webp"></a></td><td><a href="images/reopen-en-dark.png"><img alt="A tab's context menu, “Reopen in Container”, dark theme" src="images/thumb/reopen-en-dark.webp"></a></td></tr>
+</table>
+
 ### Groups
 
 In the original Firefox a group is a line in the group's color under its tabs. In MyFox tweaks a group is a backing in its color, rounded like a tab, with a label carrying its name at the start; the group's tabs are tinted with its color. A collapsed group shows the number of its tabs on the label. Hovering the label recolors the whole group.
@@ -117,6 +124,13 @@ The sidebar collapsed to icons:
 <table>
 <tr><th>Light theme</th><th>Dark theme</th></tr>
 <tr><td><a href="images/vcollapsed-en-light.png"><img alt="Vertical tabs, sidebar collapsed to icons, light theme" src="images/thumb/vcollapsed-en-light.webp"></a></td><td><a href="images/vcollapsed-en-dark.png"><img alt="Vertical tabs, sidebar collapsed to icons, dark theme" src="images/thumb/vcollapsed-en-dark.webp"></a></td></tr>
+</table>
+
+Vertical tabs apart from the sidebar, an experimental setting in about:myfox: the tabs stay on one side of the window, the sidebar with its buttons opens on the other.
+
+<table>
+<tr><th>Light theme</th><th>Dark theme</th></tr>
+<tr><td><a href="images/apart-en-light.png"><img alt="Vertical tabs at the left, the sidebar at the right, light theme" src="images/thumb/apart-en-light.webp"></a></td><td><a href="images/apart-en-dark.png"><img alt="Vertical tabs at the left, the sidebar at the right, dark theme" src="images/thumb/apart-en-dark.webp"></a></td></tr>
 </table>
 
 ### Split view
